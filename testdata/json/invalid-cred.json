@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1",
+        "username": "",
+        "password": "",
+        "errorMessage": "Email and Password is required"
+    },
+
+    {
+        "id": "2",
+        "username": "admin@email.com",
+        "password": "",
+        "errorMessage": "Password is required"
+    },
+
+    {
+        "id": "3",
+        "username": "",
+        "password": "admin@123",
+        "errorMessage": "Email is required"
+    },
+
+    {
+        "id": "4",
+        "username": "admin123@email.com",
+        "password": "admin@12345",
+        "errorMessage": "Email and Password Doesn't match"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "testid":101,
+        "name":"Madhavi",
+        "email":"Madhaviemail",
+        "password":"chawla",
+        "courses":"PHP",
+        "gender":"Female",
+        "state":"Karnataka",
+        "hobbies":["Playing","Reading","Swimming"]
+    },
+    {
+        "testid":102,
+        "name":"Karishma",
+        "email":"KarishmaEmail",
+        "password":"KumarKarishma",
+        "courses":"JMeter",
+        "gender":"Female",
+        "state":"Goa",
+        "hobbies":["Playing","Singing"]
+    },
+    {
+        "testid":103,
+        "name":"Ankita",
+        "email":"AnkitaEmail",
+        "password":"KhareKarishma",
+        "courses":"Selenium",
+        "gender":"Female",
+        "state":"Bihar",
+        "hobbies":["Playing","Singing"]
+    }
+]
